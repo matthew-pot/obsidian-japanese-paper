@@ -249,7 +249,7 @@ The repository root follows the layout that BRAT and the official `obsidianmd/ob
 ├── manifest.json     # Theme metadata (name, version, minAppVersion, author)
 ├── theme.css         # Pure-English, self-contained Obsidian stylesheet
 ├── LICENSE           # MIT License
-├── screenshot.png    # Community Themes store preview (16:9, 1024x576 px, 2x the recommended 512x288 for high-DPI screens)
+├── screenshot.png    # Community Themes store preview (16:9, 3840x2160 px, rendered natively at 3x for high-DPI screens)
 ├── README.md         # Primary English documentation
 ├── README.ja.md      # Full Japanese documentation
 └── images/           # README screenshots (light & dark modes)
