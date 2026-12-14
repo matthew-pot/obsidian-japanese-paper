@@ -248,7 +248,7 @@ HSL空間で色相 `40°`・HSL彩度 `40〜50%` を維持したまま輝度を�
 ├── manifest.json     # テーマメタデータ（name, version, minAppVersion, author）
 ├── theme.css         # 完全英語コメント化された単一スタイルシート
 ├── LICENSE           # MITライセンス全文
-├── screenshot.png    # コミュニティテーマストア用プレビュー画像（16:9、512x288 px）
+├── screenshot.png    # コミュニティテーマストア用プレビュー画像（16:9、1024x576 px：高解像度画面向けに推奨サイズ 512x288 の2倍）
 ├── README.md         # 英語版README（GitHub標準エントリポイント）
 ├── README.ja.md      # 日本語版README（本ドキュメント）
 └── images/           # README用スクリーンショット（ライト／ダーク）
