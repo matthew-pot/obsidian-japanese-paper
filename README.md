@@ -13,6 +13,13 @@ It ships with two symmetrically calibrated modes:
 - **Light Mode — *Torinoko Day* (`#F5EEE0` canvas):** Luminous, glare-free unbleached eggshell *washi* paired with warm oil-soot *Sumi* (`#23211E`) and mineral pigments.
 - **Dark Mode — *Sumi-zome Nocturne* (`#201E1B` canvas):** Deep oil-soot sumi-dyed paper paired with soft *Torinoko* shade typography (`#ECE5D7`) for restful nocturnal writing.
 
+### Screenshots
+
+| Light Mode — *Torinoko Day* | Dark Mode — *Sumi-zome Nocturne* |
+| :---: | :---: |
+| ![Light mode: headings, highlight, callout and numbered list](./images/light-top.png) | ![Dark mode: headings, highlight, callout and numbered list](./images/dark-top.png) |
+| ![Light mode: table, task list, internal link and code block](./images/light-lower.png) | ![Dark mode: table, task list, internal link and code block](./images/dark-lower.png) |
+
 ---
 
 ## Table of Contents
@@ -239,7 +246,8 @@ The repository root follows the layout that BRAT and the official `obsidianmd/ob
 ├── theme.css         # Pure-English, self-contained Obsidian stylesheet
 ├── LICENSE           # MIT License
 ├── README.md         # Primary English documentation
-└── README.ja.md      # Full Japanese documentation
+├── README.ja.md      # Full Japanese documentation
+└── images/           # README screenshots (light & dark modes)
 ```
 A `screenshot.png` preview image (`16:9`, `512x288` px recommended) is not included yet; it will be added to the repository root before the theme is submitted to the official Community Themes directory. The installable zip is attached to each [release](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest).
 

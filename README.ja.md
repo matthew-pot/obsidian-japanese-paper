@@ -13,6 +13,13 @@
 - **ライトモード — *Torinoko Day / 昼の鳥の子紙*（主キャンバス `#F5EEE0`）：** 眩しさを抑えた清澄な鳥の子紙の生成り肌の上に、ほのかな温かみを持つ油煙墨（`#23211E`）と日本画の岩絵具が端正に発色する標準モード。
 - **ダークモード — *Sumi-zome Nocturne / 墨染・夜紙*（主キャンバス `#201E1B`）：** 油煙墨で深く染め上げた暗色和紙の上に、昼の鳥の子紙陰影色（`#ECE5D7`）と基調色（`#F5EEE0`）で文字を浮かび上がらせる夜間低負荷モード。
 
+### スクリーンショット
+
+| ライトモード — *Torinoko Day / 昼の鳥の子紙* | ダークモード — *Sumi-zome Nocturne / 墨染・夜紙* |
+| :---: | :---: |
+| ![ライトモード：見出し・ハイライト・Callout・番号付きリスト](./images/light-top.png) | ![ダークモード：見出し・ハイライト・Callout・番号付きリスト](./images/dark-top.png) |
+| ![ライトモード：テーブル・タスクリスト・内部リンク・コードブロック](./images/light-lower.png) | ![ダークモード：テーブル・タスクリスト・内部リンク・コードブロック](./images/dark-lower.png) |
+
 ---
 
 ## 目次
@@ -237,7 +244,8 @@ HSL空間で色相 `40°`・HSL彩度 `40〜50%` を維持したまま輝度を�
 ├── theme.css         # 完全英語コメント化された単一スタイルシート
 ├── LICENSE           # MITライセンス全文
 ├── README.md         # 英語版README（GitHub標準エントリポイント）
-└── README.ja.md      # 日本語版README（本ドキュメント）
+├── README.ja.md      # 日本語版README（本ドキュメント）
+└── images/           # README用スクリーンショット（ライト／ダーク）
 ```
 プレビュー画像 `screenshot.png`（`16:9`、`512x288` px推奨）はまだ含まれていません。公式コミュニティテーマディレクトリへの申請前にルートへ追加する予定です。導入用のzipは各[リリース](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest)に添付しています。
 
