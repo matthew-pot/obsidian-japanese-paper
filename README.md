@@ -47,11 +47,11 @@ In Western book history, two historical substrates dominate:
 Traditional Japanese ***washi* (和紙)** belongs to an entirely different lineage. Hand-sheeted using the cold-water *nagashi-zuki* (流し漉き) technique from the long, supple inner **bast fibers** (*jinpi-sen'i*, 靭皮繊維) of three native shrubs—*Kōzo* (paper mulberry), *Mitsumata*, and *Ganpi*—authentic *washi* requires no harsh bleaching yet lasts for over a thousand years without crumbling.
 
 ### *Torinoko-shi*: The "King of Washi" and the Eggshell Metaphor
-While many people outside Japan associate *washi* with textured, fibrous decorative paper containing visible plant strands, ***Torinoko-shi*** sits at the opposite pole of refinement and has been revered since the Heian and Muromachi periods as the **"King of Washi" (*Washi no Ō*, 和紙の王)**:
+While many people outside Japan associate *washi* with textured, fibrous decorative paper containing visible plant strands, ***Torinoko-shi*** sits at the opposite pole of refinement and has long been regarded as the **"king of papers"**—the Edo-period encyclopedia *Wakan Sansai Zue* (和漢三才図会) calls it *shiō* (紙王). *Ganpi* paper itself has been made since the Nara period (then called *hishi*, 斐紙), and the name *torinoko* appears from the 14th–15th centuries:
 
 - **Etymology ("Child of a Bird" = Eggshell):** The word *tori-no-ko* (鳥の子) literally translates to *"child of a bird"*—a classical Japanese poetic expression for a **chicken's eggshell**. Both its color (codified in traditional Japanese color nomenclature as *Torinoko-iro*, a tranquil, luminous pale cream devoid of muddy yellow) and its surface texture (extraordinarily dense, smooth, and carrying a gentle satin sheen like an eggshell or fine white porcelain) mirror a fresh eggshell.
-- **Wild *Ganpi* Bast Fibers:** *Torinoko-shi* is crafted primarily from ***Ganpi* (雁皮, *Diplomorpha sikokiana*)**, a wild mountain shrub so sensitive that it resists agricultural cultivation and must be harvested by hand from natural forests. *Ganpi* fibers are remarkably fine, short, translucent, and mucilaginous. When interlocked on a bamboo screen, they form a compact, non-porous, almost grainless sheet free of fiber clumps (*chiri*).
-- **What *"Tokugō"* (特号, Special Grade) Denotes:** Traditional *Torinoko-shi* is graded by fiber purity and finishing craftsmanship (*Tokugō* [Special Grade], *Ichigō* [No. 1], etc.). ***Torinoko-shi Tokugō*** designates the supreme archival grade—historically reserved for imperial edicts, *kana* calligraphy masterpieces, *Yamato-e* illustrated handscrolls, *Nihonga* mineral-pigment paintings, folding screens (*byōbu*), and international treaties. Brushes glide across *Torinoko-shi Tokugō* without snagging or uncontrolled ink feathering (*nijimi*), allowing the deepest *Sumi* blacks and finest crushed mineral pigments to radiate with crisp clarity.
+- **Wild *Ganpi* Bast Fibers:** *Torinoko-shi* is crafted primarily from ***Ganpi* (雁皮, *Diplomorpha sikokiana*)**, a wild mountain shrub so sensitive that it resists agricultural cultivation and must be harvested by hand from natural forests. *Ganpi* fibers are remarkably fine, short, translucent, and mucilaginous. When interlocked on a bamboo screen, they form a compact, dense, almost grainless sheet free of fiber clumps and bark specks (*chiri*).
+- **What *"Tokugō"* (特号, Special Grade) Denotes:** Present-day *Torinoko-shi* is graded by fiber content. In the classification given by the [*Zokei File*](https://zokeifile.musabi.ac.jp/%e9%b3%a5%e3%81%ae%e5%ad%90%e7%b4%99/), ***Tokugō*** (Special Grade) is made from *Ganpi* alone, No. 1 blends *Ganpi* with *Mitsumata*, No. 2 is *Mitsumata* only, and No. 3 adds wood pulp. *Tokugō* is therefore the grade closest to the historical all-*Ganpi* paper that was used for *kana* calligraphy, illustrated handscrolls, *Nihonga* mineral-pigment painting, and sliding-door and folding-screen (*fusuma*, *byōbu*) paper. Brushes glide across *Torinoko-shi Tokugō* without snagging or uncontrolled ink feathering (*nijimi*), allowing the deepest *Sumi* blacks and finest crushed mineral pigments to radiate with crisp clarity.
 
 Translating *Torinoko-shi Tokugō* into a digital writing canvas solves a core dilemma of screen ergonomics: **it achieves the clean, crisp intellectual clarity of white paper while retaining the gentle, non-glare organic warmth of unbleached natural plant fibers.**
 
@@ -59,10 +59,10 @@ Translating *Torinoko-shi Tokugō* into a digital writing canvas solves a core d
 
 ## 2. Colorimetric Provenance: Musashino Art University *Zokei File* Analysis
 
-Rather than picking an arbitrary warm off-white by eye, every surface token in **Japanese Paper (Torinoko)** is mathematically anchored to a pixel-level colorimetric analysis of an authentic physical specimen documented in the **[Zokei File — Materials, Tools, and Techniques of Art and Design (造形ファイル — アートとデザインの素材・道具・技法)](https://zokeifile.musabi.ac.jp/)**, an open educational digital archive published online by **Musashino Art University (武蔵野美術大学)** in Tokyo.
+Rather than picking an arbitrary warm off-white by eye, every surface token in **Japanese Paper (Torinoko)** is mathematically anchored to a pixel-level colorimetric analysis of an authentic physical specimen documented in the "[Washi (和紙)](https://zokeifile.musabi.ac.jp/%e5%92%8c%e7%b4%99/)" entry of the **[Zokei File — Materials, Tools, and Techniques of Art and Design (造形ファイル — アートとデザインの素材・道具・技法)](https://zokeifile.musabi.ac.jp/)**, an open educational digital archive published online by **Musashino Art University (武蔵野美術大学)** in Tokyo.
 
 ### 2.1 Strict Single-Sheet Isolation & Measured Optical Data
-In the *Zokei File* reference photography for *washi*, three distinct sheets are layered for visual comparison: *Torinoko-shi Tokugō* (top-left), *Ōmi Ganpi-shi* (middle), and *Tosa Ganpi-shi* (bottom). To guarantee complete material purity, the colorimetric pipeline isolated **exclusively** the interior polygon of the *Torinoko-shi Tokugō* specimen (`128,238` pure paper pixels), strictly masking out:
+In the *Zokei File* photograph of papers made mainly from *Ganpi* (雁皮を主原料とした和紙), three distinct sheets are layered for visual comparison: *Torinoko-shi Tokugō* (top-left), *Ōmi Ganpi-shi* (middle), and *Tosa Ganpi-shi* (bottom). To guarantee complete material purity, the colorimetric pipeline isolated **exclusively** the interior polygon of the *Torinoko-shi Tokugō* specimen (`128,238` pure paper pixels), strictly masking out:
 - The underlying *Ōmi Ganpi-shi* and *Tosa Ganpi-shi* sheets.
 - The exterior drop shadow cast by the sheet edge onto the layer below.
 - An 8-pixel interior boundary margin along every cut edge to eliminate JPEG `8x8` DCT macroblock ringing artifacts.
@@ -77,7 +77,7 @@ The measured optical distribution of *Torinoko-shi Tokugō* revealed remarkable 
 | **Median (P50)** | `245.00, 238.00, 224.00` | **`#F5EEE0`** | `0.9508, 0.0200, 84.6°` | `40.0°, 8.6%, 96.1%` | Symmetric bell-curve distribution |
 | **Sheen Highlight Band (P90–P95)** | `248, 241, 227` – `249, 241, 228` | `#F8F1E3`–`#F9F1E4` | `0.9609, 0.0193, 80.1°` | `37.1°–40.0°, 8.4%, 97.6%` | Normalized to Sheen **`#F8F2E6`** |
 | **Inner Shade Band (P10–P02)** | `240, 235, 221` – `239, 233, 216` | `#F0EBDD`–`#EFE9D8` | `0.9402–0.9341, 0.0194–0.0235, 90.6°` | `44.2°, 7.9%–9.6%, 94.1%–93.7%` | Perceptual chroma remains invariant ($C \approx 0.020$) |
-| **Printed Caption Ink Core (P10)** | `32.0, 28.0, 21.0` | `#201C15` | `0.2312, 0.0185, 81.0°` | `38.2°, 34.4%, 12.5%` | Warm lampblack charcoal affinity |
+| **Printed Caption Ink Core (P10)** | `32.0, 28.0, 21.0` | `#201C15` | `0.2286, 0.0144, 81.6°` | `38.2°, 34.4%, 12.5%` | Warm lampblack charcoal affinity |
 
 Notice two critical physical insights:
 1. **Triple Convergence on `#F5EEE0`:** The sRGB mean, the physically linear-light RGB mean (computed by linearizing sRGB via IEC 61966-2-1 $\gamma \approx 2.4$ prior to spatial integration), and the pixel median all converge on **`#F5EEE0`**. Over 96% of all pixels across the sheet reside within a razor-thin brightness window (HSV Value `93.7%–97.6%`) and ultra-low saturation band (HSV Saturation `7.9%–9.6%`).
@@ -149,8 +149,8 @@ Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all 
 - **Non-Text UI Contrast (WCAG 2.1 SC 1.4.11):** Interactive control boundaries that convey state—checkbox borders, blockquote left rules, and active indentation guides (`#8C8475`)—deliver **`3.21 : 1`** against `#F5EEE0` (exceeding the `3.0 : 1` AA threshold), while passive structural pane dividers (`#DBD4C5`, `1.28 : 1`) remain serene and form input fields (`#C9C2B2`, `1.54 : 1` with `#F8F2E6` sheen fill) remain effortlessly locatable.
 
 ### 3.3 Pillar III — Minimizing Visual Stress & Cognitive Friction
-1. **Natural Short-Wavelength Blue-Light Attenuation:** Pure white (`#FFFFFF`, `B = 255`) emits peak short-wavelength blue radiance on modern LED and OLED monitors. `#F5EEE0` (`R = 245, G = 238, B = 224`) naturally attenuates blue-channel emission by **`12.2%`** while preserving a high overall luminance (`92%` HSL lightness), eliminating bright-screen eye strain without distorting hues like aggressive OS orange night-shift filters.
-2. **Halation & Astigmatic Irradiation Suppression:** Maximum black-on-white contrast (`21.0 : 1`) causes **halation** (irradiation)—where bright background light spills visually across dark character strokes, causing letter edges to shimmer or blur (especially fatiguing for readers with astigmatism). By pairing `#F5EEE0` with `#23211E` (`13.91 : 1`) and capping bold/H1 headings at `#1F1D1A` (`14.56 : 1`), the theme stays strictly within the ergonomic **`12 : 1` – `15 : 1`** sweet spot.
+1. **Natural Short-Wavelength Blue-Light Attenuation:** Pure white (`#FFFFFF`, `B = 255`) emits peak short-wavelength blue radiance on modern LED and OLED monitors. `#F5EEE0` (`R = 245, G = 238, B = 224`) lowers the blue channel's sRGB value by **`12.2%`**—roughly a quarter less blue light in linear terms (about `25%`)—while preserving a high overall lightness (`92%` HSL lightness). This softens bright-screen glare without the hue distortion of aggressive OS orange night-shift filters. (This is a design rationale, not a medical claim.)
+2. **Halation & Astigmatic Irradiation Suppression:** Maximum black-on-white contrast (`21.0 : 1`) causes **halation** (irradiation)—where bright background light spills visually across dark character strokes, causing letter edges to shimmer or blur (especially fatiguing for readers with astigmatism). By pairing `#F5EEE0` with `#23211E` (`13.91 : 1`) and capping bold/H1 headings at `#1F1D1A` (`14.56 : 1`), the theme stays within its own **`12 : 1` – `15 : 1`** design target for body and heading text—well above the WCAG AAA minimum of `7 : 1`, but below the harshest extremes.
 3. **Mode-Specific Font Smoothing:** Applying `-webkit-font-smoothing: antialiased` globally in light mode artificially thins delicate horizontal serif/Mincho strokes on macOS and high-DPI displays, forcing extra ciliary muscle accommodation. Conversely, in dark mode, native subpixel rendering causes light-on-dark glyphs to bloom overly thick. This theme scopes `antialiased` / `grayscale` font smoothing **exclusively to `.theme-dark`**, ensuring razor-sharp Mincho hairlines by day and clean, bloom-free letterforms by night.
 4. **Zero Horizontal Luminance Shift Across the Reading Column:** Diagonal gradients or tight radial vignettes alter background luminance from the start of a line to its end, forcing micro-adaptations of the pupil during horizontal reading saccades. This theme employs a wide, off-axis peripheral `radial-gradient(125% 115% at 10% 6%, #F8F2E6 0%, #F5EEE0 28%, #F5EEE0 84%, #F1EBDD 100%)` that locks the entire central reading column (`28%–84%`) to a uniform `#F5EEE0` while preserving *Torinoko*'s top-left eggshell luster at the outer periphery. Users who prefer 100% solid color across ultrawide panes can toggle **Flat Paper Surface Mode** in Style Settings.
 5. **Bilingual Editorial Typography (Eliminating Dependent CJK Latin Glyphs):** When a Japanese font (`BIZ UDPMincho`, `Yu Mincho`, etc.) is placed first in a CSS `font-family` stack, English words and numbers are rendered using the CJK font's built-in *dependent Latin glyphs* (*jūzoku ōbun*, 従属欧文), which often suffer from awkward kerning and uneven stroke weights. By placing proportional Western book serifs (`Source Serif 4`, `Iowan Old Style`, `Charter`, `Georgia`) **ahead** of Japanese Mincho typefaces, Latin script renders with true editorial proportions while Japanese characters fall through seamlessly to authentic Mincho glyphs—paired with an ergonomic `44rem` line measure (`~36–42` CJK chars / `~65–75` Latin chars per line) and a spacious `1.84` line height.
@@ -169,23 +169,24 @@ Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all 
 ## 4. Installation
 
 ### Method A: Manual Obsidian Theme Installation (Recommended)
-1. Download and extract `Japanese-Paper-Obsidian-Theme.zip`.
-2. Copy the extracted **`Japanese Paper`** folder (containing `manifest.json` and `theme.css`) into your vault's `.obsidian/themes/` directory:
+1. Download `Japanese-Paper-Obsidian-Theme.zip` from the [latest release](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest) and extract it.
+2. Copy the extracted **`Japanese Paper (Torinoko)`** folder (containing `manifest.json` and `theme.css`) into your vault's `.obsidian/themes/` directory. Keep the folder name exactly as it is: it must match the `name` in `manifest.json`.
    ```text
-   <Your-Vault>/.obsidian/themes/Japanese Paper/
+   <Your-Vault>/.obsidian/themes/Japanese Paper (Torinoko)/
    ├── manifest.json
    └── theme.css
    ```
+   (`.obsidian` is a hidden folder; on macOS press `Cmd + Shift + .` in Finder to show it.)
 3. In Obsidian, open **Settings $\rightarrow$ Appearance $\rightarrow$ Themes** and select **`Japanese Paper (Torinoko)`** from the dropdown menu.
 4. Set **Base color scheme** under **Settings $\rightarrow$ Appearance** to **Light** for *Torinoko Day* (`#F5EEE0`) or **Dark** for *Sumi-zome Nocturne* (`#201E1B`).
 
 ### Method B: Install via BRAT (GitHub Auto-Updates)
 1. Install and enable the **BRAT** community plugin in Obsidian.
-2. Open the Command Palette (`Ctrl/Cmd + P`) and run **`BRAT: Add a beta theme for testing`**.
+2. Open BRAT's settings and add a beta theme (or run BRAT's add-beta-theme command from the Command Palette, `Ctrl/Cmd + P`; the exact label differs between BRAT versions).
 3. Enter this GitHub repository's URL (`https://github.com/matthew-pot/obsidian-japanese-paper`).
 
-### Method C: Obsidian Community Themes Store
-Once registered in the official Obsidian Community Themes directory:
+### Method C: Obsidian Community Themes Store (Not Yet Available)
+This theme is not yet listed in the official Obsidian Community Themes directory. Once it is registered:
 1. Go to **Settings $\rightarrow$ Appearance $\rightarrow$ Themes $\rightarrow$ Manage**.
 2. Search for **`Japanese Paper (Torinoko)`**, click **Install and use**.
 
@@ -220,7 +221,7 @@ The theme works out-of-the-box using built-in system fonts on macOS (`Iowan Old 
 - **Code (Monospace):** [UDEV Gothic](https://github.com/yuru7/udev-gothic) (merges JetBrains Mono with BIZ UDGothic at strict 1:2 halfwidth/fullwidth alignment) or [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
 
 ### Display & Color-Temperature Calibration Notes
-Because `#F5EEE0` already attenuates short-wavelength blue light optically by `~12.2%`, running aggressive daytime warm-screen filters (such as strong macOS Night Shift, Windows Night Light, or heavy f.lux warmth during daylight hours) will double-shift the delicate `84.6°` eggshell hue toward orange. For the truest *Torinoko* paper appearance during daytime work, a standard **sRGB / D65 (6500K)** display profile is recommended.
+Because `#F5EEE0` already carries a lower blue channel than pure white (`12.2%` lower in sRGB value, about `25%` in linear light), running aggressive daytime warm-screen filters (such as strong macOS Night Shift, Windows Night Light, or heavy f.lux warmth during daylight hours) will double-shift the delicate `84.6°` eggshell hue toward orange. For the truest *Torinoko* paper appearance during daytime work, a standard **sRGB / D65 (6500K)** display profile is recommended.
 
 ---
 
@@ -229,8 +230,8 @@ Because `#F5EEE0` already attenuates short-wavelength blue light optically by `~
 - **Minimum Obsidian Version:** `v1.5.0+` (Desktop: macOS, Windows, Linux; Mobile: iOS, iPadOS, Android).
 - **Supported Core & Views:** Live Preview (CM6), Reading View, Source Mode, Properties (YAML metadata UI), Callouts, Tables, Canvas, Graph View, Search, Modals, and Style Settings.
 
-### GitHub Repository Layout (Obsidian Community Theme Specification)
-When hosting this theme on GitHub (compatible with both BRAT and `obsidianmd/obsidian-releases` pull requests), place the files at the repository root as follows:
+### GitHub Repository Layout
+The repository root follows the layout that BRAT and the official `obsidianmd/obsidian-releases` theme directory expect:
 
 ```text
 .
@@ -240,7 +241,7 @@ When hosting this theme on GitHub (compatible with both BRAT and `obsidianmd/obs
 ├── README.md         # Primary English documentation
 └── README.ja.md      # Full Japanese documentation
 ```
-*(Tip: If submitting to the official Obsidian Community Themes directory, add a `16:9` `screenshot.png` preview image at `512x288` px or higher to the repository root.)*
+A `screenshot.png` preview image (`16:9`, `512x288` px recommended) is not included yet; it will be added to the repository root before the theme is submitted to the official Community Themes directory. The installable zip is attached to each [release](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest).
 
 ---
 
