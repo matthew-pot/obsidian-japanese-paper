@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Japanese Paper (Torinoko) — Obsidian Theme v1.1.2
+   Japanese Paper (Torinoko) — Obsidian Theme v1.1.3
    Author    : Matthew (matthew-pot)
    Copyright : Copyright (c) 2026 Matthew (matthew-pot)
    License   : MIT License
@@ -21,7 +21,7 @@
      (muddy tan / kraft-paper shift) caused by naive HSL darkening.
    - Layer 1: Light-Receiving Sheen (Torinoko Sheen) : #F8F2E6 (RGB: 248, 242, 230 / OKLCH: 0.963, 0.017, 84.6deg)
    - Layer 2: Generalized Washi Base (Torinoko Base) : #F5EEE0 (RGB: 245, 238, 224 / OKLCH: 0.951, 0.020, 84.6deg)
-   - Layer 2.5: Subtle Inner Shade (Torinoko Alt)    : #F0EADC (RGB: 240, 234, 220 / OKLCH: 0.938, 0.020, 87.5deg / Measured P10)
+   - Layer 2.5: Subtle Inner Shade (Torinoko Alt)    : #F0EADC (RGB: 240, 234, 220 / OKLCH: 0.938, 0.020, 87.5deg / Normalized from measured P10 #F0EBDD)
    - Layer 3: Paper Surface Shade (Torinoko Shade)   : #ECE5D7 (RGB: 236, 229, 215 / OKLCH: 0.924, 0.020, 84.6deg)
    - Layered Fold Subtle (Kasane Subtle)             : #E6DFD1 (OKLCH: 0.905, 0.020, 84.6deg)
    - Layered Fold A (Kasane Border Light)            : #DBD4C5 (OKLCH: 0.871, 0.022, 85.9deg / Quiet pane divider)
@@ -111,7 +111,7 @@ body {
   /* Strictly Monotonic Obsidian Base Scale (00 = Brightest Sheen -> 100 = Deepest Sumi) */
   --color-base-00: var(--washi-sheen);          /* #F8F2E6: Layer 1 Sheen (elevated cards, form fields) */
   --color-base-05: var(--washi-base);           /* #F5EEE0: Layer 2 Torinoko Base (primary editor canvas) */
-  --color-base-10: var(--washi-alt);            /* #F0EADC: Layer 2.5 Measured P10 Shade (code & alt surfaces) */
+  --color-base-10: var(--washi-alt);            /* #F0EADC: Layer 2.5 Inner Shade, normalized from measured P10 (code & alt surfaces) */
   --color-base-20: var(--washi-shade);          /* #ECE5D7: Layer 3 Iso-chromatic Shade (sidebars & tab bar) */
   --color-base-25: var(--washi-kasane-subtle);  /* #E6DFD1: Ribbon, titlebar & hover surfaces */
   --color-base-30: var(--washi-kasane-border);  /* #DBD4C5: Quiet structural pane dividers */
@@ -203,7 +203,7 @@ body {
   --link-external-color: var(--enogu-gunjo);
   --link-external-color-hover: var(--enogu-gunjo-hover);
   --link-unresolved-color: var(--enogu-shuzumi);
-  --link-unresolved-opacity: 0.90;
+  --link-unresolved-opacity: 1; /* Opacity below 1 would dilute the audited 7.70:1 to 6.27:1; the dashed underline carries the "unresolved" cue instead */
   --link-unresolved-decoration-style: dashed;
   --link-unresolved-decoration-color: rgba(138, 37, 29, 0.48);
 
@@ -264,7 +264,7 @@ body {
   --checkbox-border-color-hover: var(--enogu-gunjo);
   --checkbox-marker-color: var(--washi-sheen);
   --checklist-done-color: var(--sumi-haizumi);
-  --list-marker-color: #70685B;
+  --list-marker-color: var(--sumi-haizumi); /* Ordered-list numerals are text: 5.71:1 on canvas, 5.24:1 on callout tints (AA+) */
   --indentation-guide-color: rgba(179, 172, 156, 0.50);
   --indentation-guide-color-active: var(--washi-kasane-deep);
 
@@ -334,7 +334,7 @@ body {
   --color-base-00: #201E1B; /* Primary editor canvas: Sumi-dyed washi */
   --color-base-05: #24221F;
   --color-base-10: #272420; /* Code & alternate surfaces */
-  --color-base-20: #191715; /* Sidebars & outer chrome */
+  --color-base-20: #2A2723; /* Raised surface step. Kept monotonic for plugins; the darker sidebar tone lives in --background-secondary below */
   --color-base-25: #2D2A25;
   --color-base-30: #38342E; /* Pane dividers */
   --color-base-35: #4A453D; /* Form input borders */
@@ -367,7 +367,7 @@ body {
 
   --background-primary: #201E1B;
   --background-primary-alt: #272420;
-  --background-secondary: #191715;
+  --background-secondary: #191715; /* Sidebars & outer chrome: one step below the canvas */
   --background-secondary-alt: #141210;
 
   --background-modifier-hover: rgba(245, 238, 224, 0.06);
@@ -414,7 +414,9 @@ body {
   --link-external-color: #92BEE3;
   --link-external-color-hover: #B4D4EE;
   --link-unresolved-color: #E6877E;
-  --link-unresolved-opacity: 0.88;
+  --link-unresolved-opacity: 1; /* Keeps 6.44:1 (0.88 opacity diluted it to 5.29:1) */
+  --link-unresolved-decoration-style: dashed;
+  --link-unresolved-decoration-color: rgba(230, 135, 126, 0.52);
 
   --tag-color: #ECE5D7;
   --tag-color-hover: #F8F2E6;
@@ -625,19 +627,73 @@ body {
   margin-inline: 0;
 }
 
+/* Callouts — tint and accent rule that work with both generations of --callout-color.
+   Older Obsidian releases define --callout-color as an "R, G, B" triplet; current releases define it
+   as a complete color. Each paint is therefore declared twice, on two DIFFERENT properties. The form
+   that does not fit the running app is invalid at computed-value time, so that one property falls back
+   to its harmless initial value (transparent / none) and exactly one of the pair paints.
+   The outline color is left to the app, which reads --callout-border-opacity in either generation. */
 .callout {
-  border-radius: var(--radius-m);
-  border-width: 1px;
-  border-left-width: 3.5px;
-  border-color: rgba(var(--callout-color), 0.28);
-  border-left-color: rgb(var(--callout-color));
+  --callout-border-width: 1px;
+  --callout-border-opacity: 0.28;
+  --callout-radius: var(--radius-m);
+  position: relative;
+  border-inline-start-width: 0;
+  padding-inline-start: calc(var(--size-4-6) + 3.5px);
   background-color: rgba(var(--callout-color), 0.065);
+  background-image: linear-gradient(
+    color-mix(in srgb, var(--callout-color) 6.5%, transparent),
+    color-mix(in srgb, var(--callout-color) 6.5%, transparent)
+  );
   box-shadow: var(--shadow-s);
+}
+
+/* Solid 3.5px accent rule on the inline-start edge (clipped to the corner radius by the callout's overflow) */
+.callout::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 3.5px;
+  background-color: rgb(var(--callout-color));
+  background-image: linear-gradient(var(--callout-color), var(--callout-color));
+  pointer-events: none;
+}
+
+/* Quote / cite callouts: the app default is a neutral mid-gray (#9E9E9E, 2.21:1 on the light tint).
+   Re-inked with Hai-zumi / faint text: 5.24:1 light, 5.88:1 dark (AA+), and warm like the rest of the palette. */
+.callout[data-callout="quote"],
+.callout[data-callout="cite"] {
+  border-color: color-mix(in srgb, var(--text-faint) 28%, transparent);
+  background-color: color-mix(in srgb, var(--text-faint) 6.5%, transparent);
+  background-image: none;
+}
+
+.callout[data-callout="quote"]::before,
+.callout[data-callout="cite"]::before {
+  background-color: var(--text-faint);
+  background-image: none;
+}
+
+.callout[data-callout="quote"] > .callout-title,
+.callout[data-callout="cite"] > .callout-title,
+.callout[data-callout="quote"] > .callout-title .callout-icon .svg-icon,
+.callout[data-callout="cite"] > .callout-title .callout-icon .svg-icon {
+  color: var(--text-faint);
 }
 
 .callout-title {
   font-weight: 600;
   letter-spacing: 0.015em;
+}
+
+/* Monospace text opts out of the body letter-spacing: tracking is added per glyph, so it would break
+   the strict 1:2 halfwidth/fullwidth grid of CJK coding fonts (two halfwidth cells would outgrow one fullwidth cell). */
+.markdown-rendered code,
+.markdown-rendered pre,
+.cm-s-obsidian .HyperMD-codeblock,
+.cm-s-obsidian span.cm-inline-code {
+  letter-spacing: 0;
 }
 
 /* Inline Code (Reading View) */
@@ -844,7 +900,7 @@ settings:
   -
     id: washi-flat-mode
     title: Flat Paper Surface Mode (Disable Luster Gradient)
-    description: Disables the subtle peripheral luster gradient and fixes the Markdown editor canvas to a solid Japanese Paper base color (#F5EEE0).
+    description: Disables the subtle peripheral luster gradient and fixes the Markdown editor canvas to the solid base color of the active mode (#F5EEE0 in light mode, #201E1B in dark mode).
     type: class-toggle
     default: false
   -
