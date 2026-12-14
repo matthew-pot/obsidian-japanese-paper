@@ -192,8 +192,7 @@ Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all 
 2. Open BRAT's settings and add a beta theme (or run BRAT's add-beta-theme command from the Command Palette, `Ctrl/Cmd + P`; the exact label differs between BRAT versions).
 3. Enter this GitHub repository's URL (`https://github.com/matthew-pot/obsidian-japanese-paper`).
 
-### Method C: Obsidian Community Themes Store (Not Yet Available)
-This theme is not yet listed in the official Obsidian Community Themes directory. Once it is registered:
+### Method C: Obsidian Community Themes Store
 1. Go to **Settings $\rightarrow$ Appearance $\rightarrow$ Themes $\rightarrow$ Manage**.
 2. Search for **`Japanese Paper (Torinoko)`**, click **Install and use**.
 
@@ -245,11 +244,12 @@ The repository root follows the layout that BRAT and the official `obsidianmd/ob
 ├── manifest.json     # Theme metadata (name, version, minAppVersion, author)
 ├── theme.css         # Pure-English, self-contained Obsidian stylesheet
 ├── LICENSE           # MIT License
+├── screenshot.png    # Community Themes store preview (16:9, 512x288 px)
 ├── README.md         # Primary English documentation
 ├── README.ja.md      # Full Japanese documentation
 └── images/           # README screenshots (light & dark modes)
 ```
-A `screenshot.png` preview image (`16:9`, `512x288` px recommended) is not included yet; it will be added to the repository root before the theme is submitted to the official Community Themes directory. The installable zip is attached to each [release](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest).
+The installable zip is attached to each [release](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest).
 
 ---
 
