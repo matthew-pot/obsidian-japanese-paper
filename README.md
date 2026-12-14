@@ -76,11 +76,11 @@ The measured optical distribution of *Torinoko-shi Tokugō* revealed remarkable 
 | **Linear-Light Physical Mean** | `244.79, 237.87, 223.87` | **`#F5EEE0`** | `0.9508, 0.0200, 84.6°` | `40.0°, 8.6%, 96.1%` | Zero gamma-averaging skew |
 | **Median (P50)** | `245.00, 238.00, 224.00` | **`#F5EEE0`** | `0.9508, 0.0200, 84.6°` | `40.0°, 8.6%, 96.1%` | Symmetric bell-curve distribution |
 | **Sheen Highlight Band (P90–P95)** | `248, 241, 227` – `249, 241, 228` | `#F8F1E3`–`#F9F1E4` | `0.9609, 0.0193, 80.1°` | `37.1°–40.0°, 8.4%, 97.6%` | Normalized to Sheen **`#F8F2E6`** |
-| **Inner Shade Band (P10–P02)** | `240, 235, 221` – `239, 233, 216` | `#F0EBDD`–`#EFE9D8` | `0.9402–0.9341, 0.0194–0.0235, 90.6°` | `44.2°, 7.9%–9.6%, 94.1%–93.7%` | Perceptual chroma remains invariant ($C pprox 0.020$) |
+| **Inner Shade Band (P10–P02)** | `240, 235, 221` – `239, 233, 216` | `#F0EBDD`–`#EFE9D8` | `0.9402–0.9341, 0.0194–0.0235, 90.6°` | `44.2°, 7.9%–9.6%, 94.1%–93.7%` | Perceptual chroma remains invariant ($C \approx 0.020$) |
 | **Printed Caption Ink Core (P10)** | `32.0, 28.0, 21.0` | `#201C15` | `0.2312, 0.0185, 81.0°` | `38.2°, 34.4%, 12.5%` | Warm lampblack charcoal affinity |
 
 Notice two critical physical insights:
-1. **Triple Convergence on `#F5EEE0`:** The sRGB mean, the physically linear-light RGB mean (computed by linearizing sRGB via IEC 61966-2-1 $\gamma pprox 2.4$ prior to spatial integration), and the pixel median all converge on **`#F5EEE0`**. Over 96% of all pixels across the sheet reside within a razor-thin brightness window (HSV Value `93.7%–97.6%`) and ultra-low saturation band (HSV Saturation `7.9%–9.6%`).
+1. **Triple Convergence on `#F5EEE0`:** The sRGB mean, the physically linear-light RGB mean (computed by linearizing sRGB via IEC 61966-2-1 $\gamma \approx 2.4$ prior to spatial integration), and the pixel median all converge on **`#F5EEE0`**. Over 96% of all pixels across the sheet reside within a razor-thin brightness window (HSV Value `93.7%–97.6%`) and ultra-low saturation band (HSV Saturation `7.9%–9.6%`).
 2. **Comparison Against Animal Parchment (`#EEDEC0`):** While animal-skin parchment and *Torinoko-shi* share virtually the same organic warm hue angle (HSL `39°` vs `40°`; OKLCH `83.2°` vs `84.6°`), *Torinoko-shi* exhibits **less than half the chroma** (OKLCH $C = 0.0200$ vs $0.0434$; HSV Saturation `8.6%` vs `19.3%`) and significantly higher lightness (HSL Lightness `92.0%` vs `84.3%`).
 
 > **Note on Intellectual Property & Non-Affiliation:** No photographs, cropped textures, or copyrighted visual assets from Musashino Art University's *Zokei File* are bundled, embedded, or redistributed in this theme. Only statistical colorimetric coordinates derived from optical measurement are used. This project is an independent open-source work by **Matthew (matthew-pot)** and is not officially affiliated with or endorsed by Musashino Art University.
@@ -91,7 +91,7 @@ A major pitfall when building a UI theme around a warm off-white base (`#F5EEE0`
 If a designer holds HSL hue (`40°`) and HSL saturation (`~40–50%`) roughly steady while lowering HSL lightness—a common approach in CSS design—**perceptual chroma in human vision balloons dramatically**:
 - Naive HSL darkening of `#F5EEE0` ($C = 0.020$) produces borders like `#DDD2BC` ($C = 0.032$) and `#9E8F75` ($C = 0.041$, HSV saturation `25.9%`). Visually, the sidebars and borders lose the crisp eggshell purity of *Torinoko-shi* and mutate into muddy tan kraft paper or aged cardboard.
 
-In physical reality, as proven by the measured P10–P02 shade pixels of *Torinoko-shi Tokugō* (`#F0EBDD`, $C = 0.0194$), **shaded *Torinoko* paper maintains a constant, disciplined perceptual chroma ($C pprox 0.020$)**. Therefore, every surface and border token in **Japanese Paper (Torinoko)** is calibrated in the perceptually uniform **OKLCH** color space along an **iso-chromatic curve** ($C \in [0.017, 0.024]$, $h \in [83^\circ, 88^\circ]$):
+In physical reality, as proven by the measured P10–P02 shade pixels of *Torinoko-shi Tokugō* (`#F0EBDD`, $C = 0.0194$), **shaded *Torinoko* paper maintains a constant, disciplined perceptual chroma ($C \approx 0.020$)**. Therefore, every surface and border token in **Japanese Paper (Torinoko)** is calibrated in the perceptually uniform **OKLCH** color space along an **iso-chromatic curve** ($C \in [0.017, 0.024]$, $h \in [83^\circ, 88^\circ]$):
 
 | Obsidian Base Token | Hex | OKLCH ($L, C, h$) | HSV Sat. | Contrast vs `#F5EEE0` | Architectural Role in Light Mode |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -124,7 +124,7 @@ The theme is governed by three non-negotiable engineering pillars: **Material Ae
 4. **Symmetrical Dark Mode (*Sumi-zome Nocturne*, 墨染・夜紙):** Dark mode is not a generic cool-gray slate theme. It represents *Torinoko* paper steeped in deep *Yuen-zumi* (`#201E1B`), upon which typography rises in the exact daylight *Torinoko* tones: `#ECE5D7` (*Torinoko Shade*) for body text, `#F5EEE0` (*Torinoko Base*) for H2/italics, and `#F8F2E6` (*Torinoko Sheen*) for H1/bold emphasis.
 
 ### 3.2 Pillar II — Maximizing Legibility (Multi-Surface WCAG 2.1 Engineering)
-Many themes claim WCAG compliance by testing text colors solely against their brightest editor background. In Obsidian, however, text routinely appears atop darker composite surfaces: fenced code blocks (`#F0EADC`), sidebars (`#ECE5D7`), ribbon/titlebars (`#E6DFD1`), active file-explorer selections (`rgba(219, 212, 197, 0.55)` composited over `#ECE5D7` $ightarrow$ `#E3DCCD`), and tinted callouts.
+Many themes claim WCAG compliance by testing text colors solely against their brightest editor background. In Obsidian, however, text routinely appears atop darker composite surfaces: fenced code blocks (`#F0EADC`), sidebars (`#ECE5D7`), ribbon/titlebars (`#E6DFD1`), active file-explorer selections (`rgba(219, 212, 197, 0.55)` composited over `#ECE5D7` $\rightarrow$ `#E3DCCD`), and tinted callouts.
 
 Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all actual rendering surfaces** using the official WCAG 2.1 relative luminance formula:
 
@@ -157,7 +157,7 @@ Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all 
 
 ### 3.4 Obsidian & CodeMirror 6 Architectural Decisions
 - **`body`-Scoped Foundation Overrides:** Obsidian's core `app.css` declares `--font-text-theme`, `--line-height-normal`, `--file-line-width`, and `--radius-*` directly on `body`. Declaring theme overrides only on `:root` causes them to be silently overridden by `body` defaults. All typographic and geometric foundation tokens are properly bound to `body`.
-- **Strictly Monotonic `--color-base-00` $ightarrow$ `--color-base-100` Scale:** Preserves full compatibility with third-party Obsidian plugins (Dataview, Kanban, Calendar, Excalidraw, Bases) that rely on monotonic base-token progression, while assigning `--background-primary: var(--washi-base)` (`#F5EEE0`).
+- **Strictly Monotonic `--color-base-00` $\rightarrow$ `--color-base-100` Scale:** Preserves full compatibility with third-party Obsidian plugins (Dataview, Kanban, Calendar, Excalidraw, Bases) that rely on monotonic base-token progression, while assigning `--background-primary: var(--washi-base)` (`#F5EEE0`).
 - **Markdown-Only Luster Scoping:** Scopes the subtle luster gradient strictly to `.workspace-leaf-content[data-type="markdown"] .view-content`, preventing visual bleed into Graph View, Canvas, PDF viewers, or database views.
 - **Heading-Only `optimizeLegibility`:** Restricts `text-rendering: optimizeLegibility` to `.inline-title` and `h1`–`h3` so CodeMirror 6 never suffers keystroke lag or cursor drift in long documents.
 - **Seamless Multi-Line Live Preview Code Blocks:** Joins `.HyperMD-codeblock-begin`, middle `.HyperMD-codeblock-bg` lines, and `.HyperMD-codeblock-end` into a single unified bordered container rather than slicing code blocks into per-line capsules.
@@ -176,29 +176,29 @@ Every ink and pigment in **Japanese Paper (Torinoko)** was audited across **all 
    ├── manifest.json
    └── theme.css
    ```
-3. In Obsidian, open **Settings $ightarrow$ Appearance $ightarrow$ Themes** and select **`Japanese Paper (Torinoko)`** from the dropdown menu.
-4. Set **Base color scheme** under **Settings $ightarrow$ Appearance** to **Light** for *Torinoko Day* (`#F5EEE0`) or **Dark** for *Sumi-zome Nocturne* (`#201E1B`).
+3. In Obsidian, open **Settings $\rightarrow$ Appearance $\rightarrow$ Themes** and select **`Japanese Paper (Torinoko)`** from the dropdown menu.
+4. Set **Base color scheme** under **Settings $\rightarrow$ Appearance** to **Light** for *Torinoko Day* (`#F5EEE0`) or **Dark** for *Sumi-zome Nocturne* (`#201E1B`).
 
 ### Method B: Install via BRAT (GitHub Auto-Updates)
 1. Install and enable the **BRAT** community plugin in Obsidian.
 2. Open the Command Palette (`Ctrl/Cmd + P`) and run **`BRAT: Add a beta theme for testing`**.
-3. Enter this GitHub repository's URL (`https://github.com/matthew-pot/<repository-name>`).
+3. Enter this GitHub repository's URL (`https://github.com/matthew-pot/obsidian-japanese-paper`).
 
 ### Method C: Obsidian Community Themes Store
 Once registered in the official Obsidian Community Themes directory:
-1. Go to **Settings $ightarrow$ Appearance $ightarrow$ Themes $ightarrow$ Manage**.
+1. Go to **Settings $\rightarrow$ Appearance $\rightarrow$ Themes $\rightarrow$ Manage**.
 2. Search for **`Japanese Paper (Torinoko)`**, click **Install and use**.
 
 ### Method D: Standalone CSS Snippet
 1. Download `theme.css` (optionally rename it to `japanese-paper-torinoko.css` so it displays under a descriptive name in Obsidian's snippet list).
 2. Place it inside `<Your-Vault>/.obsidian/snippets/`.
-3. Go to **Settings $ightarrow$ Appearance $ightarrow$ CSS snippets**, click the reload icon, and toggle it **On**.
+3. Go to **Settings $\rightarrow$ Appearance $\rightarrow$ CSS snippets**, click the reload icon, and toggle it **On**.
 
 ---
 
 ## 5. Customization (Style Settings Plugin)
 
-If you install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) community plugin, you can customize the theme interactively under **Settings $ightarrow$ Style Settings $ightarrow$ Japanese Paper (Torinoko)**:
+If you install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) community plugin, you can customize the theme interactively under **Settings $\rightarrow$ Style Settings $\rightarrow$ Japanese Paper (Torinoko)**:
 
 | Setting | ID | Default | Description |
 | :--- | :--- | :--- | :--- |
