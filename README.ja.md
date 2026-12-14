@@ -192,8 +192,8 @@ HSL空間で色相 `40°`・HSL彩度 `40〜50%` を維持したまま輝度を�
 2. BRATの設定画面でベータテーマを追加します（コマンドパレット `Ctrl/Cmd + P` からBRATのベータテーマ追加コマンドを実行しても構いません。表示名はBRATのバージョンによって異なります）。
 3. 本GitHubリポジトリのURL（`https://github.com/matthew-pot/obsidian-japanese-paper`）を入力して追加します。
 
-### 方法C：Obsidian公式コミュニティテーマストアから導入する（現在は未登録）
-本テーマはまだ公式コミュニティテーマディレクトリに登録されていません。登録後は、**設定 $\rightarrow$ 外観 $\rightarrow$ テーマ $\rightarrow$ 管理（Manage）** から **`Japanese Paper (Torinoko)`** を検索し、ワンクリックで導入できます。
+### 方法C：Obsidian公式コミュニティテーマストアから導入する
+**設定 $\rightarrow$ 外観 $\rightarrow$ テーマ $\rightarrow$ 管理（Manage）** から **`Japanese Paper (Torinoko)`** を検索し、ワンクリックで導入できます。
 
 ### 方法D：CSSスニペットとして単体導入する
 1. `theme.css` をダウンロードします（スニペット一覧で識別しやすいよう `japanese-paper-torinoko.css` 等にリネームしても構いません）。
@@ -243,11 +243,12 @@ HSL空間で色相 `40°`・HSL彩度 `40〜50%` を維持したまま輝度を�
 ├── manifest.json     # テーマメタデータ（name, version, minAppVersion, author）
 ├── theme.css         # 完全英語コメント化された単一スタイルシート
 ├── LICENSE           # MITライセンス全文
+├── screenshot.png    # コミュニティテーマストア用プレビュー画像（16:9、512x288 px）
 ├── README.md         # 英語版README（GitHub標準エントリポイント）
 ├── README.ja.md      # 日本語版README（本ドキュメント）
 └── images/           # README用スクリーンショット（ライト／ダーク）
 ```
-プレビュー画像 `screenshot.png`（`16:9`、`512x288` px推奨）はまだ含まれていません。公式コミュニティテーマディレクトリへの申請前にルートへ追加する予定です。導入用のzipは各[リリース](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest)に添付しています。
+導入用のzipは各[リリース](https://github.com/matthew-pot/obsidian-japanese-paper/releases/latest)に添付しています。
 
 ---
 
