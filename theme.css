@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Japanese Paper (Torinoko) — Obsidian Theme v1.1.1
+   Japanese Paper (Torinoko) — Obsidian Theme v1.1.2
    Author    : Matthew (matthew-pot)
    Copyright : Copyright (c) 2026 Matthew (matthew-pot)
    License   : MIT License
@@ -605,9 +605,8 @@ body {
 .cm-s-obsidian span.cm-hmd-internal-link,
 .cm-s-obsidian span.cm-link,
 .cm-s-obsidian span.cm-url {
-  text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
-  transition: color 120ms ease, text-decoration-color 120ms ease;
+  transition: color var(--anim-duration-fast) ease, text-decoration-color var(--anim-duration-fast) ease;
 }
 
 .markdown-rendered mark,
@@ -674,14 +673,15 @@ body {
 
 /* Fenced Code Block (Reading View) */
 .markdown-rendered pre {
-  background-color: var(--code-background) !important;
+  background-color: var(--code-background);
   border: 1px solid var(--background-modifier-border);
   border-radius: var(--radius-m);
 }
 
-/* Fenced Code Block (Live Preview CM6 — Joins individual line backgrounds into a single seamless container) */
-.markdown-source-view.mod-cm6 .HyperMD-codeblock-bg {
-  background-color: var(--code-background) !important;
+/* Fenced Code Block (Live Preview CM6 — Joins individual line backgrounds into a single seamless container).
+   `.cm-line` raises specificity above the active-line highlight in section 8, so the code background stays intact on the cursor line. */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-bg {
+  background-color: var(--code-background);
   border-left: 1px solid var(--background-modifier-border);
   border-right: 1px solid var(--background-modifier-border);
   border-radius: 0;
@@ -817,12 +817,14 @@ select:focus,
   border-radius: 2px;
 }
 
+/* Reduced motion: zero Obsidian's animation duration variables, which drive both the app's own
+   animations and this theme's transitions, instead of forcing durations on every element. */
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+  body {
+    --anim-duration-superfast: 0s;
+    --anim-duration-fast: 0s;
+    --anim-duration-moderate: 0s;
+    --anim-duration-slow: 0s;
   }
 }
 
