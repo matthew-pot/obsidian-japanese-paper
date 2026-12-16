@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Japanese Paper (Torinoko) — Obsidian Theme v1.1.4
+   Japanese Paper (Torinoko) — Obsidian Theme v1.1.5
    Author    : Matthew (matthew-pot)
    Copyright : Copyright (c) 2026 Matthew (matthew-pot)
    License   : MIT License
@@ -37,8 +37,9 @@
    - Usu-zumi (Diluted Sumi, Muted Text)             : #504A42 ( 7.58:1 vs #F5EEE0 /  7.30:1 vs Code #F0EADC / AAA)
    - Hai-zumi (Ash Sumi, Faint Metadata & Comments)  : #635C53 ( 5.71:1 vs #F5EEE0 /  4.83:1 vs Active Nav / AA+ everywhere)
    - Iwa-Gunjo (Mineral Azurite, Links & Accents)    : #1B486B ( 8.32:1 vs #F5EEE0 /  8.01:1 vs Code #F0EADC / AAA)
-   - Shuzumi (Vermilion Sumi, Inline Code & Errors)  : #8A251D ( 7.70:1 vs #F5EEE0 /  7.41:1 vs Code #F0EADC / AAA)
+   - Shuzumi (Vermilion Sumi, Inline Code & Errors)  : #7D3322 ( 7.68:1 vs #F5EEE0 /  7.39:1 vs Code #F0EADC / AAA)
    - Iwa-Rokusho (Mineral Malachite, Strings & OK)   : #23543A ( 7.58:1 vs #F5EEE0 /  7.29:1 vs Code #F0EADC / AAA)
+   - Seiji (Celadon, Green on Dark Surfaces & Notices): #A7D8C1 (10.48:1 vs #201E1B / 9.74:1 vs Code #272420 / 9.22:1 vs Notice #2C2824 / AAA)
    - Kodai-murasaki (Ancient Purple, Keywords)       : #58335A ( 8.93:1 vs #F5EEE0 /  8.60:1 vs Code #F0EADC / AAA)
    - Odo (Yellow Ochre, Numeric Values & Warnings)   : #6B4210 ( 7.54:1 vs #F5EEE0 /  7.26:1 vs Code #F0EADC / AAA)
    - Taisha (Burnt Sienna, Properties)               : #6B3716 ( 8.33:1 vs #F5EEE0 /  8.02:1 vs Code #F0EADC / AAA)
@@ -68,8 +69,9 @@ body {
 
   --enogu-gunjo: #1B486B;
   --enogu-gunjo-hover: #12334D;
-  --enogu-shuzumi: #8A251D;
-  --enogu-rokusho: #23543A;
+  --enogu-shuzumi: #7D3322;
+  --enogu-rokusho: #23543A; /* Green for paper surfaces */
+  --enogu-seiji: #A7D8C1;   /* Green for dark surfaces & notices: oklch(0.841 0.060 164.6) */
   --enogu-kodaimurasaki: #58335A;
   --enogu-odo: #6B4210;
   --enogu-taisha: #6B3716;
@@ -123,8 +125,8 @@ body {
   --color-base-100: var(--sumi-yuen);           /* #23211E: Oil-Soot Sumi (WCAG AAA 13.91:1) */
 
   /* Semantic Accent RGB Triplets (Calibrated to pass WCAG AA+ to AAA even on tinted callout fills) */
-  --color-red-rgb: 138, 37, 29;
-  --color-red: #8A251D;
+  --color-red-rgb: 125, 51, 34;
+  --color-red: #7D3322;
   --color-orange-rgb: 130, 70, 18;
   --color-orange: #824612;
   --color-yellow-rgb: 115, 81, 14;
@@ -137,8 +139,8 @@ body {
   --color-blue: #1B486B;
   --color-purple-rgb: 88, 51, 90;
   --color-purple: #58335A;
-  --color-pink-rgb: 130, 46, 70;
-  --color-pink: #822E46;
+  --color-pink-rgb: 116, 63, 87;
+  --color-pink: #743F57;
 
   /* Accent HSL (Mineral Azurite / Deep Indigo-Iron) */
   --accent-h: 206;
@@ -159,7 +161,7 @@ body {
   --background-modifier-form-field: var(--washi-sheen);
   --background-modifier-success: var(--enogu-rokusho);
   --background-modifier-error: var(--enogu-shuzumi);
-  --background-modifier-error-hover: #701D16;
+  --background-modifier-error-hover: #65291C;
   --background-modifier-cover: rgba(35, 33, 30, 0.36);
   --background-modifier-box-shadow: rgba(44, 40, 36, 0.08);
 
@@ -203,9 +205,9 @@ body {
   --link-external-color: var(--enogu-gunjo);
   --link-external-color-hover: var(--enogu-gunjo-hover);
   --link-unresolved-color: var(--enogu-shuzumi);
-  --link-unresolved-opacity: 1; /* Opacity below 1 would dilute the audited 7.70:1 to 6.27:1; the dashed underline carries the "unresolved" cue instead */
+  --link-unresolved-opacity: 1; /* Opacity below 1 would dilute the audited 7.68:1 to 5.85:1; the dashed underline carries the "unresolved" cue instead */
   --link-unresolved-decoration-style: dashed;
-  --link-unresolved-decoration-color: rgba(138, 37, 29, 0.48);
+  --link-unresolved-decoration-color: rgba(125, 51, 34, 0.48);
 
   /* --- Tags & Metadata Property Pills --- */
   --tag-color: #36322C;
@@ -240,13 +242,13 @@ body {
   --code-normal: var(--sumi-yuen);
   --code-comment: var(--sumi-haizumi);        /* 5.49:1 on #F0EADC (AA+) */
   --code-function: var(--enogu-gunjo);        /* 8.01:1 on #F0EADC (AAA) */
-  --code-important: var(--enogu-shuzumi);     /* 7.41:1 on #F0EADC (AAA) */
+  --code-important: var(--enogu-shuzumi);     /* 7.39:1 on #F0EADC (AAA) */
   --code-keyword: var(--enogu-kodaimurasaki); /* 8.60:1 on #F0EADC (AAA) */
   --code-operator: #36322C;                   /* 10.6:1 on #F0EADC (AAA) */
   --code-property: var(--enogu-taisha);       /* 8.02:1 on #F0EADC (AAA) */
   --code-punctuation: var(--sumi-usuzumi);    /* 7.30:1 on #F0EADC (AAA) */
   --code-string: var(--enogu-rokusho);        /* 7.29:1 on #F0EADC (AAA) */
-  --code-tag: var(--enogu-shuzumi);           /* 7.41:1 on #F0EADC (AAA) */
+  --code-tag: var(--enogu-shuzumi);           /* 7.39:1 on #F0EADC (AAA) */
   --code-value: var(--enogu-odo);             /* 7.26:1 on #F0EADC (AAA) */
 
   /* --- Tables --- */
@@ -344,14 +346,14 @@ body {
   --color-base-70: #CCC2B0; /* Muted text (9.43:1 / AAA) */
   --color-base-100: #ECE5D7; /* Body text: Torinoko Shade (13.27:1 / AAA, halation-controlled) */
 
-  --color-red-rgb: 230, 135, 126;
-  --color-red: #E6877E;
+  --color-red-rgb: 218, 141, 133;
+  --color-red: #DA8D85;
   --color-orange-rgb: 226, 158, 102;
   --color-orange: #E29E66;
   --color-yellow-rgb: 229, 193, 120;
   --color-yellow: #E5C178;
-  --color-green-rgb: 147, 204, 166;
-  --color-green: #93CCA6;
+  --color-green-rgb: 167, 216, 193;
+  --color-green: var(--enogu-seiji);
   --color-cyan-rgb: 134, 194, 204;
   --color-cyan: #86C2CC;
   --color-blue-rgb: 146, 190, 227;
@@ -377,16 +379,17 @@ body {
   --background-modifier-border-focus: #C9C2B2;
   --background-modifier-form-field: #1B1916;
   --background-modifier-success: #2A6345;
-  --background-modifier-error: #9E3227;
+  --background-modifier-error: #903E2F;
+  --background-modifier-error-hover: #7C3326; /* Light text stays at 7.99:1 on hover (the app default would fall back to --color-red: 2.32:1) */
   --background-modifier-cover: rgba(10, 9, 8, 0.72);
 
   --text-normal: #ECE5D7;
   --text-muted: #CCC2B0;
   --text-faint: #ABA191;
   --text-on-accent: #191715;
-  --text-error: #E6877E;
+  --text-error: #DA8D85;
   --text-warning: #E5C178;
-  --text-success: #93CCA6;
+  --text-success: var(--enogu-seiji);
 
   --text-selection: rgba(146, 190, 227, 0.24);
   --text-highlight-bg: rgba(204, 158, 62, 0.28);
@@ -413,10 +416,10 @@ body {
   --link-color-hover: #B4D4EE;
   --link-external-color: #92BEE3;
   --link-external-color-hover: #B4D4EE;
-  --link-unresolved-color: #E6877E;
-  --link-unresolved-opacity: 1; /* Keeps 6.44:1 (0.88 opacity diluted it to 5.29:1) */
+  --link-unresolved-color: #DA8D85;
+  --link-unresolved-opacity: 1; /* Keeps 6.44:1 (0.88 opacity dilutes it to 5.31:1) */
   --link-unresolved-decoration-style: dashed;
-  --link-unresolved-decoration-color: rgba(230, 135, 126, 0.52);
+  --link-unresolved-decoration-color: rgba(218, 141, 133, 0.52);
 
   --tag-color: #ECE5D7;
   --tag-color-hover: #F8F2E6;
@@ -443,13 +446,13 @@ body {
   --code-normal: #ECE5D7;
   --code-comment: #A69C8C;
   --code-function: #92BEE3;
-  --code-important: #E6877E;
+  --code-important: #DA8D85;
   --code-keyword: #CCA6CE;
   --code-operator: #DBD4C5;
   --code-property: #E6AC7C;
   --code-punctuation: #C4B9A7;
-  --code-string: #93CCA6;
-  --code-tag: #E6877E;
+  --code-string: var(--enogu-seiji);
+  --code-tag: #DA8D85;
   --code-value: #E5C178;
 
   --table-header-background: #2B2723;
@@ -488,8 +491,8 @@ body {
 
   --graph-line: rgba(201, 194, 178, 0.24);
   --graph-node: #DBD4C5;
-  --graph-node-focused: #E6877E;
-  --graph-node-tag: #93CCA6;
+  --graph-node-focused: #DA8D85;
+  --graph-node-tag: var(--enogu-seiji);
   --graph-node-attachment: #92BEE3;
   --graph-node-unresolved: #857B6D;
   --graph-text: #ECE5D7;
@@ -882,6 +885,95 @@ select:focus,
     --anim-duration-moderate: 0s;
     --anim-duration-slow: 0s;
   }
+}
+
+/* ==========================================================================
+   8.5 NOTICES & STATUS MESSAGES (Dark Surface in Both Modes)
+   Obsidian draws notices on a dark surface even in light mode, where the paper
+   pigments fall to 1.85-2.03:1. Semantic tokens are therefore re-declared for a
+   dark surface inside .notice. Ratios below are measured against #2C2824.
+   ========================================================================== */
+body {
+  --notice-background: #2C2824;
+  --notice-color: #ECE5D7;             /* 11.67:1 */
+  --notice-border: 1px solid #7A7265;  /* 3.08:1 vs notice / 3.50:1 vs #201E1B */
+
+  /* Links differ from body text by only 1.67:1 (light) / 1.57:1 (dark): the underline is required */
+  --link-decoration: underline;
+  --link-external-decoration: underline;
+  --link-decoration-thickness: 1px;
+}
+
+.notice {
+  --text-normal: #ECE5D7;
+  --text-muted: #CCC2B0;               /* 8.29:1 */
+  --text-faint: #ABA191;
+  --text-accent: #C8B99D;              /* 7.58:1 */
+  --text-accent-hover: #ECE5D7;
+  --text-success: var(--enogu-seiji);  /* 9.22:1 */
+  --text-error: #DA8D85;               /* 5.66:1 */
+  --text-warning: #E5C178;             /* 8.52:1 */
+  --text-on-accent: #191715;
+
+  --link-color: #92BEE3;               /* 7.45:1 */
+  --link-color-hover: #B4D4EE;         /* 9.47:1 */
+  --link-external-color: #92BEE3;
+  --link-external-color-hover: #B4D4EE;
+
+  /* Buttons, icons and inline code need their own surfaces, or light-mode values leak in */
+  --interactive-normal: #38342E;
+  --interactive-hover: #4A453D;
+  --interactive-accent: #C9C2B2;       /* 8.25:1 */
+  --interactive-accent-hover: #DBD4C5;
+  --icon-color: #CCC2B0;
+  --icon-color-hover: #ECE5D7;
+  --icon-color-active: #ECE5D7;
+  --icon-color-focused: #ECE5D7;
+  --code-normal: #ECE5D7;
+  --code-background: #38342E;
+  --background-modifier-hover: rgba(245, 238, 224, 0.06);
+  --background-modifier-active-hover: rgba(245, 238, 224, 0.11);
+  --background-modifier-border: #7A7265;
+  --background-modifier-border-focus: #C9C2B2;
+  --background-modifier-error: #903E2F;
+  --background-modifier-error-hover: #7C3326;
+
+  box-shadow: inset 3px 0 0 #B3AC9C, var(--shadow-s); /* Edge rule: 6.47:1 */
+}
+
+.is-phone .notice {
+  box-shadow: inset 3px 0 0 #B3AC9C;
+}
+
+.mod-rtl .notice {
+  box-shadow: inset -3px 0 0 #B3AC9C;
+}
+
+/* The underline itself comes from the --link-decoration variables above */
+.notice a {
+  text-underline-offset: 0.22em;
+}
+
+/* Progress track: the bar rises from 1.58:1 to 10.08:1 */
+.theme-light .notice progress[value]::-webkit-progress-bar {
+  background-color: #191715;
+  box-shadow: inset 0 0 0 1px #4A453D;
+}
+
+/* Deep green / red fills need light text in dark mode (2.53:1 -> 6.34:1, 2.50:1 -> 6.46:1) */
+.theme-dark .message.mod-success,
+.theme-dark .changelog-item.mod-success:before,
+.theme-dark .message.mod-error,
+.theme-dark .changelog-item.mod-failed:before,
+.theme-dark .tooltip.mod-error {
+  color: #F8F2E6;
+}
+
+.theme-dark button.mod-warning,
+.theme-dark button.mod-destructive.mod-cta,
+.notice button.mod-warning,
+.notice button.mod-destructive.mod-cta {
+  --text-color: #F8F2E6;
 }
 
 /* ==========================================================================
